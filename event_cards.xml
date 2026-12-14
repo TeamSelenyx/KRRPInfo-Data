@@ -68,13 +68,13 @@
         <id>2026_app_open_banner</id>
         <title>KRRP 정보 앱 테스트 오픈!</title>
         <subtitle>다양한 기능을 모아둔 KRRP 정보 앱이 테스트 오픈했습니다! 사용해보시고 다양한 의견 부탁드립니다!</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/kartrider_rush_plus_main.jpg</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/kartrider_rush_plus_main.jpg</imageUrl>
         <startAt>*</startAt>
         <endAt>*</endAt>
         <popup>
             <title>KRRP 정보 앱 테스트 오픈!</title>
             <date>2026-10-18</date>
-            <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/kartrider_rush_plus_main.jpg</image>
+            <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/kartrider_rush_plus_main.jpg</image>
             <text> Nexon Open API를 이용해서 카러플과 관련된 기능들을 사용하실 수 있습니다.\n 카러플 공식 커뮤니티에 올라온 게시글들을 보거나, 다른 유저들을 목록에 추가해서 친한 사람들 또는 보고 싶지 않은 유저들을 카테고리로 구분해서 저장하거나 다른 유저들이랑 공유할 수 있습니다.\n\n 그리고 빠른 쿠폰 입력을 위해 앱에 회원 코드를 설정해두면, 쿠폰 탭에서 자신의 회원 코드를 바로 복사해서 사용할 수 있습니다.\n\n(이 앱은 Nexon 측 공식 앱이 아니며, 이 앱에서 지원되는 기능이 어느순간 갑자기 사라질 수도 있습니다.)</text>
         </popup>
     </event>
@@ -84,7 +84,7 @@
         <title>[BETA] v0.4.0 업데이트</title>
         <subtitle>버그 수정, 새로운 기능들을 확인하려면 눌러주세요.</subtitle>
         <maxVersion>0.4.0</maxVersion>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/krrp_info_update.png</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/krrp_info_update.png</imageUrl>
         <startAt>2026-10-24T18:30:00</startAt>
         <endAt>2026-11-17T23:59:59</endAt>
         <popup>
@@ -106,7 +106,7 @@
         <title>[BETA] v0.5.0 업데이트</title>
         <subtitle>버그 수정, 새로운 기능들을 확인하려면 눌러주세요.</subtitle>
         <maxVersion>0.5.0</maxVersion>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/krrp_info_update.png</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/krrp_info_update.png</imageUrl>
         <startAt>2026-11-16T23:00:00</startAt>
         <endAt>*</endAt>
         <popup>
@@ -128,7 +128,7 @@
         <title>[BETA] v0.6.0 업데이트</title>
         <subtitle>버그 수정, 새로운 기능들을 확인하려면 눌러주세요.</subtitle>
         <maxVersion>0.6.0</maxVersion>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/krrp_info_update.png</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/krrp_info_update.png</imageUrl>
         <startAt>2026-11-17T00:00:00</startAt>
         <endAt>*</endAt>
         <popup>
@@ -149,10 +149,19 @@
         <id>S42_update_preview</id>
         <title>시즌 업데이트 미리보기</title>
         <subtitle>배너를 눌러서 S42 일정들을 확인하실 수 있습니다.</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/S42_preview.png</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/S42_preview.png</imageUrl>
         <seasonPreview>true</seasonPreview>
         <startAt>2026-11-16T00:00:00</startAt>
         <endAt>*</endAt>
+    </event>
+
+    <event>
+        <id>s42_tech_lab_event</id>
+        <title>S42 테크 랩, 신규 카트바디 출시!</title>
+        <subtitle>신규 레전드 Hybrid 카트바디, 배찌 스쿨 카트를 테크 랩에서 만나보세요!</subtitle>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/bazzi_school_kart_preview.jpg</imageUrl>
+        <startAt>2026-12-04T00:00:00Z</startAt>
+        <endAt>2027-01-06T23:59:59Z</endAt>
     </event>
 
     <!--
@@ -160,8 +169,8 @@
         <id>S42_update_preview_image</id>
         <title>시즌 업데이트 미리보기(이미지)</title>
         <subtitle>배너를 눌러 S42 일정을 확인하실 수 있습니다.</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/S42_preview.png</imageUrl>
-        <fullImage>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/S42_update_preview.jpg</fullImage>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/S42_preview.png</imageUrl>
+        <fullImage>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/S42_update_preview.jpg</fullImage>
         <startAt>2026-11-16T00:00:00</startAt>
         <endAt>*</endAt>
     </event>
@@ -171,13 +180,13 @@
         <id>discord_open</id>
         <title>Discord 서버 오픈!</title>
         <subtitle>KRRP 정보의 Discord 서버가 오픈되었습니다.</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/discord_banner.jpeg</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/discord_banner.jpeg</imageUrl>
         <startAt>2026-11-25T00:00:00</startAt>
         <endAt>*</endAt>
         <popup>
             <title>Discord 서버 오픈</title>
             <date>2026-11-25</date>
-            <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/discord_banner.jpeg</image>
+            <image>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/discord_banner.jpeg</image>
             <text> KRRP 정보의 Discord 서버가 오픈되었습니다. 이곳에서 이후 업데이트에 대한 소식들과 다른 사람들과 소통을 해보세요.\n\n 앱을 사용하면서 발생하는 버그나 개선 사항들도 작성하실 수 있습니다. 추후 진행될 업데이트에 해당 피드백들이 적용될 수 있으니 많은 관심 바랍니다.</text>
             <buttons>
                 <button>
@@ -195,7 +204,7 @@
         <id>discord_coming_soon</id>
         <title>Discord 서버 오픈 예정</title>
         <subtitle>KRRP 정보 앱의 Discord 서버가 오픈 준비중 입니다.</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/discord_banner.jpeg</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/discord_banner.jpeg</imageUrl>
         <startAt>2026-10-29T00:00:00</startAt>
         <endAt>2026-11-24T23:59:59</endAt>
     </event>
@@ -204,7 +213,7 @@
         <id>S42_preivew</id>
         <title>시즌 42 콘텐츠 미리보기</title>
         <subtitle>꽃향기 가득한 비밀의 정원에서 펼쳐지는 레이싱 모험!</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/S42_preview.png</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/S42_preview.png</imageUrl>
         <linkUrl>https://forum.nexon.com/kartrush/board_view?board=833&thread=3572108&stickyBoard=1</linkUrl>
         <startAt>2026-11-02T00:00:00</startAt>
         <endAt>2026-11-12T23:59:59</endAt>
@@ -224,7 +233,7 @@
         <id>orbit_station_event</id>
         <title>오빗 스테이션</title>
         <subtitle>신규, 복귀 유저들을 초대해서 무료 레전드 카트를 얻어보세요.</subtitle>
-        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Banner/refs/heads/main/banner/orbit_station_preview.jpg</imageUrl>
+        <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/orbit_station_preview.jpg</imageUrl>
         <startAt>2026-09-23T00:00:00</startAt>
         <endAt>2026-10-29T23:59:59</endAt>
     </event>

@@ -38,18 +38,17 @@
 -->
 <notices>
 
-  <!-- 예시 1: 모든 사용자, 항상 보임 -->
   <notice>
-    <id>welcome_060</id>
-    <file>welcome_060.html</file>
+    <id>krrp_info_update_0.6.0</id>
+    <file>krrp_info_update_0.6.0.html</file>
     <title>KRRP 정보 0.6.0 업데이트 안내</title>
-    <date>2026-11-19</date>
+    <date>2026-12-16</date>
     <tag>업데이트</tag>
     <pinned>true</pinned>
     <minVersion>0.6.0</minVersion>
   </notice>
 
-  <!-- 예시 2: 2026-12-01 09:00(한국시간) 이후에만, 0.5.x 사용자에게만 -->
+  <!-- 0.5.0 버전 유저에게만 표시 -->
   <notice>
     <id>move_notice</id>
     <title>저장소 이전 안내</title>
@@ -57,6 +56,5 @@
     <startAt>2026-12-01T09:00:00+09:00</startAt>
     <maxVersion>0.5.99</maxVersion>
   </notice>
-
 
 </notices>
