@@ -25,14 +25,14 @@
     <id>open_event</id>
     <name>오픈 기념 쿠폰</name>
     <code>KRRP-OPEN-2026</code>
-    <endAt>2026-12-29T23:59:59</endAt>
+    <endAt>2026-12-28T23:59:59</endAt>
   </coupon>
 
   <!-- 기간 없이 항상 표시되는 예시 -->
   <coupon>
     <name>테스트 쿠폰</name>
     <code>KRRP-ALWAYS</code>
-    <endAt>2026-12-29T23:59:59</endAt>
+    <endAt>2026-12-28T23:59:59</endAt>
   </coupon>
 
 </coupons>
