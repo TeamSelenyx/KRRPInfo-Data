@@ -42,10 +42,18 @@
     <id>krrp_info_update_0.6.0</id>
     <file>krrp_info_update_0.6.0.html</file>
     <title>KRRP 정보 0.6.0 업데이트 안내</title>
-    <date>2026-12-16</date>
+    <date>2026-12-30</date>
     <tag>업데이트</tag>
     <pinned>true</pinned>
     <minVersion>0.6.0</minVersion>
+  </notice>
+
+  <notice>
+    <id>discord_open</id>
+    <file>discord_open.html</file>
+    <title>디스코드 서버 오픈 안내</title>
+    <date>2026-12-30</date>
+    <tag>공지사항</tag>
   </notice>
 
   <!-- 0.5.0 버전 유저에게만 표시 -->

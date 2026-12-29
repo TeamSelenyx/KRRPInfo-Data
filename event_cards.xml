@@ -108,7 +108,7 @@
         <maxVersion>0.5.0</maxVersion>
         <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/krrp_info_update.png</imageUrl>
         <startAt>2026-11-16T23:00:00</startAt>
-        <endAt>*</endAt>
+        <endAt>2026-12-29T23:59:59</endAt>
         <popup>
             <title>[BETA] v0.5.0 업데이트 내용</title>
             <date>2026-11-17</date>
@@ -123,18 +123,18 @@
         </popup>
     </event>
 
-    <event type="popup"> <!-- 테스트 중 -->
-        <id>krrp_update_261200</id>
+    <event type="popup">
+        <id>krrp_update_261230</id>
         <title>[BETA] v0.6.0 업데이트</title>
         <subtitle>버그 수정, 새로운 기능들을 확인하려면 눌러주세요.</subtitle>
         <maxVersion>0.6.0</maxVersion>
         <imageUrl>https://raw.githubusercontent.com/TeamSelenyx/KRRPInfo-Data/refs/heads/main/banner/krrp_info_update.png</imageUrl>
-        <startAt>2026-11-17T00:00:00</startAt>
+        <startAt>2026-12-30T00:00:00</startAt>
         <endAt>*</endAt>
         <popup>
             <title>[BETA] v0.6.0 업데이트 내용</title>
             <date>2026-12-00</date>
-            <text>업데이트 버전: v0.6.0(BETA)\n업데이트 날짜: 2026.12.00\n\n업데이트 내용:\n * 시즌 업데이트 미리보기 팝업 배너의 디자인이 일부 변경되었습니다.\n * 카러플과 관련된 일정이 있는 경우 앱 알림으로 확인할 수 있는 기능이 추가됩니다.\n * 일부 버그가 수정되고, 몇몇 기능들을 개선했습니다.</text>
+            <text>업데이트 버전: v0.6.0(BETA)\n업데이트 날짜: 2026.12.30\n\n업데이트 내용:\n * 메인 화면의 배치가 일부 변경되었습니다.\n * 시즌 업데이트 미리보기 팝업 배너의 디자인이 일부 변경되었습니다.\n * 커뮤니티 탭에서 KRRP 정보와 관련된 내용도 확인할 수 있는 기능이 추가되었습니다.\n * 카러플과 관련된 일정이 있는 경우 앱 알림으로 일정이 알려지게 패치되었습니다.\n * 쿠폰 탭에서 현재 공유되고 있는 쿠폰 목록을 확인하는 버튼과 설정한 자신의 회원코드를 바로 확인하고 복사할 수 있는 기능을 추가했습니다.\n * 일부 버그가 수정되고, 몇몇 기능들을 개선했습니다.</text>
             <buttons>
                 <button>
                     <label>업데이트 하러 가기</label>
@@ -191,7 +191,7 @@
             <buttons>
                 <button>
                     <label>Discord 서버 입장하기</label>
-                    <url>https://discord.gg/ctH5ddMStq</url>
+                    <url>https://discord.gg/ZJhfVac5YC</url>
                     <style>outlined</style>
                 </button>
             </buttons>
